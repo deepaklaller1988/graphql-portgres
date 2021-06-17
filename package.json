@@ -4,7 +4,7 @@
   "description": "Demo application",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon -w src --ext ts --exec ts-node backend/src/index.ts"
+    "start": "node init && nodemon -w src --ext ts --exec ts-node backend/src/index.ts"
   },
   "keywords": [
     "graphql",
@@ -20,6 +20,7 @@
   "dependencies": {
     "apollo-server": "2.14.2",
     "graphql": "14.1.1",
+    "node-fetch": "^3.3.2",
     "reflect-metadata": "0.1.13",
     "sqlite3": "4.2.0",
     "type-graphql": "0.17.6",
